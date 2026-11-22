@@ -25,6 +25,7 @@ A hands-on collection of Linux kernel loadable modules (LKMs) and character devi
 | [`19_dt_dev_gpios`](19_dt_dev_gpios/) | Device Tree GPIO Descriptors | `gpiod_get`, `gpiod_set_value_cansleep`, `gpiod_lookup_table`, `gpio-sim` |
 | [`20_dt_dev_data`](20_dt_dev_data/) | Driver Private Data & Multi-Instance | `devm_kzalloc`, `platform_set_drvdata`, `platform_get_drvdata`, multi-instance isolation |
 | [`21_miscdev`](21_miscdev/) | Miscellaneous Character Driver | `miscdevice`, `misc_register`, `misc_deregister`, `MISC_DYNAMIC_MINOR`, Major 10 |
+| [`22_platform_misc`](22_platform_misc/) | Platform Driver with Miscdevice | Embedding `miscdevice` in `priv`, `container_of`, dynamic `/dev/my_devX`, per-device read/write |
 
 ---
 
