@@ -27,6 +27,7 @@ A hands-on collection of Linux kernel loadable modules (LKMs) and character devi
 | [`21_miscdev`](21_miscdev/) | Miscellaneous Character Driver | `miscdevice`, `misc_register`, `misc_deregister`, `MISC_DYNAMIC_MINOR`, Major 10 |
 | [`22_platform_misc`](22_platform_misc/) | Platform Driver with Miscdevice | Embedding `miscdevice` in `priv`, `container_of`, dynamic `/dev/my_devX`, per-device read/write |
 | [`23_dt_gpio_irq`](23_dt_gpio_irq/) | Platform Driver with GPIO Interrupts | `platform_get_irq`, `gpiod_to_irq`, `devm_request_irq`, `IRQF_TRIGGER_FALLING`, `gpio-sim` |
+| [`24_dt_mmio`](24_dt_mmio/) | Platform Driver with MMIO | `platform_get_resource`, `IORESOURCE_MEM`, `devm_ioremap`, `readl`, `writel` |
 
 ---
 
