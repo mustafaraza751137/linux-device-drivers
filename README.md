@@ -29,6 +29,7 @@ A hands-on collection of Linux kernel loadable modules (LKMs) and character devi
 | [`23_dt_gpio_irq`](23_dt_gpio_irq/) | Platform Driver with GPIO Interrupts | `platform_get_irq`, `gpiod_to_irq`, `devm_request_irq`, `IRQF_TRIGGER_FALLING`, `gpio-sim` |
 | [`24_dt_mmio`](24_dt_mmio/) | Platform Driver with MMIO | `platform_get_resource`, `IORESOURCE_MEM`, `devm_ioremap`, `readl`, `writel` |
 | [`25_st_irq`](25_st_irq/) | Platform Driver with MMIO & Timer IRQ | `platform_get_irq`, `devm_request_irq`, `devm_ioremap`, clearing timer IRQ registers |
+| [`26_sysfs_attr`](26_sysfs_attr/) | Platform Driver with Sysfs Attributes | `DEVICE_ATTR_RO`, `DEVICE_ATTR_WO`, `device_create_file`, `sysfs_emit`, `to_platform_device` |
 
 ---
 
